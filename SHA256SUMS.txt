@@ -1,2 +1,2 @@
-c19f4333fdd4ac947f98a61b0ee12cc9f0097f2fbb2327367ddd7f119ed7e4a4  ZHPro-Client-1.1.1-macOS-universal.dmg
+455ff990acfcbd330af49041e52d68f15ab4a187a895df9e2bb79b7fe9f6a1f1  ZHPro-Client-1.1.1-macOS-universal.dmg
 0b59d7d4a97c1fbbc7780c16b0ff7a326a03155008c70098ad0051b905b44603  ZHPro-Client-1.1.1-win-x64-Setup.exe
